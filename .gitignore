@@ -1,0 +1,38 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+app/local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+captures/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python & SQLite runtime
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+*.db-shm
+*.db-wal
+
+# Arduino build
+*.elf
+*.bin
+
+# Secrets - NEVER commit
+.env
+*token*
+*.pem
